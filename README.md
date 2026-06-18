@@ -23,7 +23,7 @@ Key Features: Task categorization, progress tracking, and persistent data storag
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HendroStrydom&layout=compact&theme=radical)
 
 📫 Connect with me
-LinkedIn: (https://www.linkedin.com/in/hendro-strydom-00295b417/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BWYDX8pwBR7uZ%2BlQ6i9%2BoAg%3D%3D)
+LinkedIn: [Visit my Profile](https://www.linkedin.com/in/hendro-strydom-00295b417/?)
 
 
 <!--
